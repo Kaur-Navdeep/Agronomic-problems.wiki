@@ -1,4 +1,5 @@
 Welcome to the Agronomic-problems wiki!
+Methods used to collect data
 1.	Plant height was measured from the 10 plants in the harvesting zone.
 2.	For collecting yield data, two middle 1 m rows were harvested from the center of the plot. Plants were removed from the soil with the shovel to capture as many roots as possible.
 3.	Roots were separated from the stem using clippers.
