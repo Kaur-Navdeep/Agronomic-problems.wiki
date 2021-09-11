@@ -7,5 +7,5 @@ Detail of the column names used in data
 3. C N_rates - This represents six nitrogen rates used in the study i.e. (0, 50, 100, 150, 200, 250) pounds per acre.
 4. D N_rates_Kg_per_ha - This represents six nitrogen rates used in the study i.e. (0, 56, 112, 168, 224, 280) kilogram per hectare
 5. E Rep - This column represents replication. There are four replications.
-6. I - J NDRE - These columns represent NDRE on 25 May 2021, 9 June 2021, 23 June 2021, 8 July 2021, and 19 July 2021 respectively.
-&. K - O NDVI - These columns represent NDRE on 25 May 2021, 9 June 2021, 23 June 2021, 8 July 2021, and 19 July 2021 respectively.
+6. I - J NDRE - These columns represent NDRE on 25 May 2021, 9 June 2021, 23 June 2021, 8 July 2021, and 19 July 2021 respectively.                                                                                                                   
+7. K - O NDVI - These columns represent NDRE on 25 May 2021, 9 June 2021, 23 June 2021, 8 July 2021, and 19 July 2021 respectively.
