@@ -11,17 +11,20 @@ Methods used to collect data.
 Detail of the column names used in data   
 1. A Plot_no. - It represents the plot number of the data collected in the field. There are four replications or blocks, and each block had twelve plots. The plot number starts from 101 to 412. The number at the hundreds place represents replication, and the numbers at tens and ones place to represent the plot position in each replication. For example, 311 represents the 11th plot in the 3rd block.
 2. B Variety - This column shows the two varieties used for the experiment, i.e., Bialobrzeskie and X-59.
-3. C N_rates_lb_per_acre - This represents six nitrogen rates used in the study i.e. (0, 50, 100, 150, 200, 250) pounds per acre.
-4. D N_rates_Kg_per_ha - This represents six nitrogen rates used in the study i.e. (0, 56, 112, 168, 224, 280) kilogram per hectare.
-5. E Rep - This column represents replication. There are four replications.
-6. F Germination_percentage - This column showed the number of plants germinated from the 98 live seeds sown in the 1.83-meter square zone. 
-7. G Stand_establishment - It represents the percentage of plants that survived in a 1.83-meter square area.
-8. H Plant_ht_1 - It shows plant height on 25 May 2021.
-9. I Plant_ht_2 - It shows plant height on 9 June 2021.
-10. J Plant_ht_3 - It shows plant height on 23 June 2021.
-11. K Plant_ht_4 - It shows plant height on 8 July 2021.
-12. L Plant_ht_5 - It shows plant height on 19 July 2021.
-13. M Days_50_percent_flowering - It shows the number of days after sowing 50% flowering was observed.
-14. N No_of_female_plants - This column represents the number of females in the measurement zone of the X-59 variety.
-15. O No_of_male_plants -This column represents the number of males in the measurement zone of the X-59 variety.
-16. P Bisexual - This column represents Bialobrzeskie variety with bisexual (monoecious) plants.
+3. C N_rates - This represents six nitrogen rates used in the study i.e. (0, 56, 112, 168, 224, 280) kilogram per hectare.
+4. D Rep - This column represents replication. There are four replications.
+5. E Germination_percentage - This column showed the number of plants germinated from the 98 live seeds sown in the 1.83-meter square zone. 
+6. F Stand_establishment - It represents the percentage of plants that survived in a 1.83-meter square area.
+7. G Plant_ht_1 - It shows plant height on 25 May 2021.
+8. H Plant_ht_2 - It shows plant height on 9 June 2021.
+9. I Plant_ht_3 - It shows plant height on 23 June 2021.
+10. J Plant_ht_4 - It shows plant height on 8 July 2021.
+11. K Plant_ht_5 - It shows plant height on 19 July 2021.
+12. L Days_50_percent_flowering - It shows the number of days after sowing 50% flowering was observed.
+13. M TS_1 - 
+14. N TKN_1 -
+15  O TP_1 -
+16. P TK_1 -
+17. Q No_of_female_plants - This column represents the number of females in the measurement zone of the X-59 variety.
+18. R No_of_male_plants -This column represents the number of males in the measurement zone of the X-59 variety.
+19. S Bisexual - This column represents Bialobrzeskie variety with bisexual (monoecious) plants.
