@@ -21,10 +21,10 @@ Detail of the column names used in data
 10. J Plant_ht_4 - It shows plant height on 8 July 2021.
 11. K Plant_ht_5 - It shows plant height on 19 July 2021.
 12. L Days_50_percent_flowering - It shows the number of days after sowing 50% flowering was observed.
-13. M TS_1 - 
-14. N TKN_1 -
-15  O TP_1 -
-16. P TK_1 -
+13. M TS_1 - Sulphur concentration in plants in g/kg on 9 June 2021
+14. N TKN_1 - Total Kjeldahl nitrogen concentration in plants in g/kg on 9 June 2021
+15  O TP_1 - Total phosphorus concentration in plants in g/kg on 9 June 2021
+16. P TK_1 - Total potassium concentration in plants in g/kg on 9 June 2021
 17. Q No_of_female_plants - This column represents the number of females in the measurement zone of the X-59 variety.
 18. R No_of_male_plants -This column represents the number of males in the measurement zone of the X-59 variety.
 19. S Bisexual - This column represents Bialobrzeskie variety with bisexual (monoecious) plants.
