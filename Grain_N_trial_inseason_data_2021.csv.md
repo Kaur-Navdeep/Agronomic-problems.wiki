@@ -23,8 +23,8 @@ Detail of the column names used in data
 12. L – days_50_per_flowering - It shows the number of days after sowing 50% flowering was observed.
 13. M – sulfur - Percent sulfur concentration in leaves on 9 June 2021
 14. N – nitrogen - Percent total Kjeldahl nitrogen in leaves on 9 June 2021
-15  O phosphorus - Percent phosphorus concentration in leaves on 9 June 2021
-16. P potassium - Percent total potassium concentration in plants on 9 June 2021
-17. Q no_of_female_plants - This column represents the number of females in the measurement zone of the X-59 variety.
-18. R no_of_male_plants - This column represents the number of males in the measurement zone of the X-59 variety.
-19. S bisexual - This column represents Bialobrzeskie variety with bisexual (monoecious) plants.
+15  O – phosphorus - Percent phosphorus concentration in leaves on 9 June 2021
+16. P – potassium - Percent total potassium concentration in plants on 9 June 2021
+17. Q – no_of_female_plants - This column represents the number of females in the measurement zone of the X-59 variety.
+18. R – no_of_male_plants - This column represents the number of males in the measurement zone of the X-59 variety.
+19. S – bisexual - This column represents Bialobrzeskie variety with bisexual (monoecious) plants.
