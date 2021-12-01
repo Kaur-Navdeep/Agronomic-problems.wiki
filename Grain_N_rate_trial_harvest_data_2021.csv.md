@@ -25,7 +25,7 @@ Detail of the column names used in data (Grain_N_rate_trial_harvest_data_2021090
 12. L – S – It represents the percentage of sulfur in leaves at harvest.
 13. M – K – It represents the percentage of potassium in leaves at harvest.
 14. N – P – It represents the percentage of phosphorus in leaves at harvest. 
-15. O – N _ It represents the percentage of total nitrogen in leaves at harvest. 
+15. O – N – It represents the percentage of total nitrogen in leaves at harvest. 
 
 
 
