@@ -14,7 +14,7 @@ Detail of the column names used in data (Grain_N_rate_trial_harvest_data_2021090
 1. A – plot_no. - It represents the plot number of the data collected in the field. There are four replications or blocks, and each block had twelve plots. The plot number starts from 101 to 412. The number at the hundreds place represents replication, and the numbers at tens and ones place to represent the plot position in each replication. For example, 311 represents the 11th plot in the 3rd block.                        
 2. B – variety - This column shows the two varieties used for the experiment, i.e., Bialobrzeskie and X-59.                                      
 3. C – trt - This represents six nitrogen rates used in the study i.e. (0, 56, 112, 168, 224, 280) kilogram per hectare
-4. D – rep - This column represents replication. There are four replications.
+4. D – block - This column represents replication. There are four replications in four blocks. The experimental design was randomized complete block design. The treatment design was a factorial design. 
 5. E – no_of_plants - This column showed the number of plants established in the harvesting zone and were harvested.
 6. F – plant_ht - This column presents the average plant of 10 plants in cm.  
 7. G – dry_biomass_yield - Biomass dry weight was the weight from the harvesting zone (1.83-meter square) in grams. It was converted into hectares by dividing with 1.83 and multiplying with 10000. This gives yield in grams per hectare. It was then converted into kg per hectare by dividing by 1000.
