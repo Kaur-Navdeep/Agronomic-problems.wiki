@@ -6,7 +6,7 @@ Detail of the column names used in data
 2. B – variety - This column shows the two varieties used for the experiment, i.e., Bialobrzeskie and X-59.
 3. C – trt - This represents six nitrogen rates used in the study i.e. (0, 56, 112, 168, 224, 280) kilogram per hectare.
 4. D – block - This column represents replication. There are four replications.
-5. E – seed_yield – It represents seed yields in kg/ha.
+5. E – grain_yield – It represents grain yields in kg/ha.
 6. F – J ndre - Columns from ndre_1 to ndre_5 represent NDRE vales on 25 May 2021, 9 June 2021, 23 June 2021, 8 July 2021, and 19 July 2021 respectively.                                                                                                                   
 7. K – O ndvi - Columns from ndvi_1 to ndvi_5 represent NDVI on 25 May 2021, 9 June 2021, 23 June 2021, 8 July 2021, and 19 July 2021 respectively.
 8. P – dry_biomass_yield – It represents dry biomass yield in kg/ha.
