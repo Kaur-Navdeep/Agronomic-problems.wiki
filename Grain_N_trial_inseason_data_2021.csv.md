@@ -15,11 +15,11 @@ Detail of the column names used in data
 4. D – block - This column represents replication. There are four replications.
 5. E – germination_percentage - This column showed the number of plants germinated from the 98 live seeds sown in the 1.83-meter square zone. 
 6. F – stand_establishment - It represents the percentage of plants that survived in a 1.83-meter square area.
-7. G – plant_ht_1 - It shows plant height on 25 May 2021.
-8. H – plant_ht_2 - It shows plant height on 9 June 2021.
-9. I – plant_ht_3 - It shows plant height on 23 June 2021.
-10. J – plant_ht_4 - It shows plant height on 8 July 2021.
-11. K – plant_ht_5 - It shows plant height on 19 July 2021.
+7. G – plant_ht_1 - It shows plant height in cm on 25 May 2021.
+8. H – plant_ht_2 - It shows plant height in cm on 9 June 2021.
+9. I – plant_ht_3 - It shows plant height in cm on 23 June 2021.
+10. J – plant_ht_4 - It shows plant height in cm on 8 July 2021.
+11. K – plant_ht_5 - It shows plant height in cm on 19 July 2021.
 12. L – days_50_per_flowering - It shows the number of days after sowing 50% flowering was observed.
 13. M – sulfur - Percent sulfur concentration in leaves on 9 June 2021
 14. N – nitrogen - Percent total Kjeldahl nitrogen in leaves on 9 June 2021
